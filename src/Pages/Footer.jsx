@@ -38,7 +38,7 @@ const Footer = () => {
                     © {new Date().getFullYear()} NewsApp | Designed & Developed by{" "}
 
                     <a
-                        href="https://thehimanshu.tech"
+                        href="https://thehimanshu.me"
                         target="_blank"
                         rel="noopener noreferrer"
                         style={{
